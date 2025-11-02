@@ -1,0 +1,9 @@
+POST http://localhost:8080/buku
+content-type: application/json
+
+{
+    "judul": "Golang Basic 6",
+    "pengarang": "Taufan",
+    "tahun_terbit": 2025,
+    "id_kategori": 1
+} 

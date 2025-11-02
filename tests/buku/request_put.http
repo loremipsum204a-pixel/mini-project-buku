@@ -1,0 +1,9 @@
+PUT http://localhost:8080/buku/4
+content-type: application/json
+
+{
+    "judul": "Golang Basic 4",
+    "pengarang": "Taufan",
+    "tahun_terbit": 2025,
+    "id_kategori": 1
+}

@@ -1,0 +1,6 @@
+PUT http://localhost:8080/kategori/3
+content-type: application/json
+
+{
+    "nama": "Programming"
+}
